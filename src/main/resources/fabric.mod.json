@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "gamma_shifter",
+  "version": "1.0.4+1.21.1-unofficial.1",
+  "name": "Gamma Shifter (UNOFFICIAL)",
+  "description": "Configurable brightness with automatic night mode for Fabric 1.21.1.",
+  "authors": [
+    "Aaron McMicking"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/gamma-shifter",
+    "sources": "https://github.com/JustHari01/Gamma-Shifter-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "assets/modid/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.aaron.gamma_shifter.GammaShifter"
+    ],
+    "modmenu": [
+      "net.aaron.gamma_shifter.config.ModMenuApiImplementation"
+    ]
+  },
+  "mixins": [
+    "gamma_shifter.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": ">=15.0.140"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "accessWidener": "gamma_shifter.accesswidener"
+}
